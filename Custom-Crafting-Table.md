@@ -1,4 +1,3 @@
-# Custom Crafting Table
 The Custom Crafting Table in PixlieFun is where most items get crafted. It's a must-have for every player and is pretty simple to obtain and use.
 
 # Tutorial Video
