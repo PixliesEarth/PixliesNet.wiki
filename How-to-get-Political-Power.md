@@ -1,0 +1,1 @@
+Political Power in Pixlies is pretty simple. For that, you need to have a minimum of 30 Minecraft levels. After every level-up from 30LVL and up, you get a random number of political power added to your nation.
