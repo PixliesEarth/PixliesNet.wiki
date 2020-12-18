@@ -13,4 +13,4 @@ Once you have done this your crafting table inventory should look like the follo
 ## Usage
 It is quite simple to use the custom crafting table, first place it down and then open it. Once you have achieved this just add items to it like you would for a regular crafting table and then **shift-right click** the block!
 ## Extras
-If your still not sure on how to obtain the custom crafting table watch the following video [video](https://www.youtube.com/watch?v=PuWUVdYWD6o)
+If your still not sure on how to obtain the custom crafting table watch the following [video](https://www.youtube.com/watch?v=PuWUVdYWD6o)
