@@ -6,5 +6,5 @@ X | 1 | 2 | 3
 2 | Minecraft:redstone_dust | [Pixlies:Machine_Base](https://github.com/PixliesEarth/PixliesNet/wiki/Machine-Block) | Minecraft:redstone_dust 
 3 | | Minecraft:redstone_dust |
 ## Extra
-The machine block is crafted in the [custom crafting table](https://github.com/PixliesEarth/PixliesNet/wiki/Custom-Crafting-Table)!
+The energy machine block is crafted in the [custom crafting table](https://github.com/PixliesEarth/PixliesNet/wiki/Custom-Crafting-Table)!
 <br><br><br><br><br>**Important**<br>*This recipe is subject to change due to its lack in complexity.*
