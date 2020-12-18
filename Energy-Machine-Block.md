@@ -1,4 +1,4 @@
-The energy machine block is used in the crafting recipes of machines that contain energy. It is just a simple crafting item and cannot be used on its own.
+The energy machine block is used in the crafting recipes of machines that contain [energy](https://github.com/PixliesEarth/PixliesNet/wiki/Energy). It is just a simple crafting item and cannot be used on its own.
 ## Crafting
 X | 1 | 2 | 3
 --- | --- | --- | ---
