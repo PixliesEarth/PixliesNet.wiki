@@ -6,8 +6,8 @@ X | 1 | 2 | 3
 2 | Minecraft:lever  | [Pixlies:Machine_Base_Energy](https://github.com/PixliesEarth/PixliesNet/wiki/Energy-Nachine-Block) | Minecraft:lever
 3 | Minecraft:redstone_dust | Minecraft:lever | Minecraft:redstone_dust
 ## Energy generation
-The manual generator converts 0.1 [mana](https://github.com/PixliesEarth/PixliesNet/wiki/Mana) into 5W of [energy](https://github.com/PixliesEarth/PixliesNet/wiki/Energy)
-
+The manual generator converts 0.1 [mana](https://github.com/PixliesEarth/PixliesNet/wiki/Mana) into 5W of [energy](https://github.com/PixliesEarth/PixliesNet/wiki/Energy)<br>
+To generate this energy you must **right click** the generator!
 
 ## Extra
 The manual generator is crafted in the [custom crafting table](https://github.com/PixliesEarth/PixliesNet/wiki/Custom-Crafting-Table)!
