@@ -3,7 +3,7 @@ The manual generator is the first generator a player can obtain, it does not giv
 X | 1 | 2 | 3
 --- | --- | --- | ---
 1 | Minecraft:redstone_dust | Minecraft:lever | Minecraft:redstone_dust
-2 | Minecraft:lever  | [Pixlies:Machine_Base_Energy](https://github.com/PixliesEarth/PixliesNet/wiki/Energy-Nachine-Block) | Minecraft:lever
+2 | Minecraft:lever  | [Pixlies:Machine_Base_Energy](https://github.com/PixliesEarth/PixliesNet/wiki/Energy-Machine-Block) | Minecraft:lever
 3 | Minecraft:redstone_dust | Minecraft:lever | Minecraft:redstone_dust
 ## Energy generation
 The manual generator converts 0.1 [mana](https://github.com/PixliesEarth/PixliesNet/wiki/Mana) into 5W of [energy](https://github.com/PixliesEarth/PixliesNet/wiki/Energy)<br>
