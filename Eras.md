@@ -1,8 +1,8 @@
 # Eras
 ## What do they do?
 Eras are used for controlling how much land a [nation](https://github.com/PixliesEarth/PixliesNet/wiki/Nations) can [claim](https://github.com/PixliesEarth/PixliesNet/wiki/Claiming).
-## Progressing threw eras
-Currently eras can only be progressed by obtaining and spending [Political Power](https://github.com/PixliesEarth/PixliesNet/wiki/Political-Power).<br>
+## Progressing through eras
+Currently, eras can only be progressed by obtaining and spending [Political Power](https://github.com/PixliesEarth/PixliesNet/wiki/Political-Power).<br>
 The current eras are<br>
 ERA | ID | Chunks([chunks/player](https://github.com/PixliesEarth/PixliesNet/wiki/Claiming)) | Cost([PoliticalPower](https://github.com/PixliesEarth/PixliesNet/wiki/Political-Power)) | TotalCost([PoliticalPower](https://github.com/PixliesEarth/PixliesNet/wiki/Political-Power))
 --- | --- | --- | --- | ---
