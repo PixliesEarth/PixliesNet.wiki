@@ -7,3 +7,4 @@ Be sure to give us suggestions by creating an issue in the [**issues**](https://
 * [Click me for nations information](https://github.com/PixliesEarth/PixliesNet/wiki/Nations)
 * [Click me for missiles information](https://github.com/PixliesEarth/PixliesNet/wiki/Missiles)
 * [Click me for energy information](https://github.com/PixliesEarth/PixliesNet/wiki/Energy)
+* [Click me for oil information](https://github.com/PixliesEarth/PixliesNet/wiki/Oil)
