@@ -17,7 +17,7 @@ At first you may think that it is complex, however its simple! The slot (with Mi
 | Pixlies:Aluminium_Dust | Minecraft:iron_ore | 7/62 |
 | Pixlies:Lithium_Dust | Minecraft:iron_ore | 5/62 |
 | Pixlies:Zinc_Dust | Minecraft:iron_ore | 5/62 |
-| Pixlies:Tin_Dust _DUST | Minecraft:iron_ore | 7/62 |
+| Pixlies:Tin_Dust | Minecraft:iron_ore | 7/62 |
 | Pixlies:Titanium_Dust | Minecraft:iron_ore | 1/62 |
 | Pixlies:Cobalt_Dust | Minecraft:iron_ore | 1/62 |
 | Pixlies:Platinum_Dust | Minecraft:iron_ore | 1/62 |
