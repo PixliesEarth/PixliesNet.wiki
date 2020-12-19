@@ -6,7 +6,7 @@ To get oil you must first get [oil shards](https://github.com/PixliesEarth/Pixli
 X | 1 | 2 | 3
 --- | --- | --- | ---
 1 | [Pixlies:Oil_Shard](https://github.com/PixliesEarth/PixliesNet/wiki/Oil-Shard) | [Pixlies:Oil_Shard](https://github.com/PixliesEarth/PixliesNet/wiki/Oil-Shard) | [Pixlies:Oil_Shard](https://github.com/PixliesEarth/PixliesNet/wiki/Oil-Shard) 
-2 | [Pixlies:Oil_Shard](https://github.com/PixliesEarth/PixliesNet/wiki/Oil-Shard) | [Pixlies:Canister](https://github.com/PixliesEarth/PixliesNet/wiki/Empty-Canister)| [Pixlies:Oil_Shard](https://github.com/PixliesEarth/PixliesNet/wiki/Oil-Shard) 
+2 | [Pixlies:Oil_Shard](https://github.com/PixliesEarth/PixliesNet/wiki/Oil-Shard) | [Pixlies:Canister](https://github.com/PixliesEarth/PixliesNet/wiki/Empty-Canister) | [Pixlies:Oil_Shard](https://github.com/PixliesEarth/PixliesNet/wiki/Oil-Shard) 
 3 | [Pixlies:Oil_Shard](https://github.com/PixliesEarth/PixliesNet/wiki/Oil-Shard) | [Pixlies:Oil_Shard](https://github.com/PixliesEarth/PixliesNet/wiki/Oil-Shard) | [Pixlies:Oil_Shard](https://github.com/PixliesEarth/PixliesNet/wiki/Oil-Shard) 
 ## Extra
-The energy machine block is crafted in the [custom crafting table](https://github.com/PixliesEarth/PixliesNet/wiki/Custom-Crafting-Table)!
+Oil can only be transported in a [empty canister](https://github.com/PixliesEarth/PixliesNet/wiki/Empty-Canister), the [empty canister](https://github.com/PixliesEarth/PixliesNet/wiki/Empty-Canister) is crafted in the [custom crafting table](https://github.com/PixliesEarth/PixliesNet/wiki/Custom-Crafting-Table)!
