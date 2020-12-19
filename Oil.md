@@ -1,7 +1,8 @@
 # Oil
 Oil is a resource used for resources like [plastics](https://github.com/PixliesEarth/PixliesNet/wiki/Plastics) and [energy](https://github.com/PixliesEarth/PixliesNet/wiki/Energy)!
 ## How to obtain oil?
-To get oil you must first get [oil shards](https://github.com/PixliesEarth/PixliesNet/wiki/Oil-Shard) and an [empty canister](https://github.com/PixliesEarth/PixliesNet/wiki/Empty-Canister), after this you have to [craft them together](https://github.com/PixliesEarth/PixliesNet/wiki/Oil#crafting)!
+To get oil you must first get [oil shards](https://github.com/PixliesEarth/PixliesNet/wiki/Oil-Shard) and an [empty canister](https://github.com/PixliesEarth/PixliesNet/wiki/Empty-Canister), after this you have to [craft them together](https://github.com/PixliesEarth/PixliesNet/wiki/Oil#crafting)!<br>
+Oil cannot be carried on its own, it needs a container, the easiest to get is the [empty canister](https://github.com/PixliesEarth/PixliesNet/wiki/Empty-Canister)!
 ## Crafting
 X | 1 | 2 | 3
 --- | --- | --- | ---
