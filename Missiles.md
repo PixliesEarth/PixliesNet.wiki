@@ -26,7 +26,7 @@ air | air | air<br>
 ## How to launch
 To launch you will need an [icbm key](https://github.com/PixliesEarth/PixliesNet/wiki/ICBM_Key), then you will need to add some [fuel](https://github.com/PixliesEarth/PixliesNet/wiki/Missiles/fuels). After this you need a [location saver](https://github.com/PixliesEarth/PixliesNet/wiki/Location_Saver)! This will need to be bound to where you wish to launch the missile to go to. Then place your [fuel](https://github.com/PixliesEarth/PixliesNet/wiki/Missiles/fuels) and [location saver](https://github.com/PixliesEarth/PixliesNet/wiki/Location_Saver) inside the [missile warhead](https://github.com/PixliesEarth/PixliesNet/wiki/Missile_Warhead) and then **right click** the [missile warhead](https://github.com/PixliesEarth/PixliesNet/wiki/Missile_Warhead) with the [icbm key](https://github.com/PixliesEarth/PixliesNet/wiki/ICBM_Key)!
 ## Missile statistics
-To get your missiles statistics just **shift-right click** the [missile warhead](https://github.com/PixliesEarth/PixliesNet/wiki/Missile_Warhead) with the [icbm key]. It will present a nice little chat representation on how powerful your missile is!
+To get your missiles statistics just **shift-right click** the [missile warhead](https://github.com/PixliesEarth/PixliesNet/wiki/Missile_Warhead) with the [icbm key](https://github.com/PixliesEarth/PixliesNet/wiki/ICBM_Key). It will present a nice little chat representation on how powerful your missile is!
 ## Fuels
 There are many fuels that can be used in a missile, these can range from cheap to very expensive and also effect the missile in different ways, there are four things a fuel can influence: 
 * The missile explosive power(also known as the radius of the explosion)
