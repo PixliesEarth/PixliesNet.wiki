@@ -23,9 +23,9 @@ At first you may think that it is complex, however its simple! The slot (with Mi
 | Pixlies:Platinum_Dust | Minecraft:iron_ore | 1/62 |
 | Pixlies:Lead_Dust | Minecraft:iron_ore | 2/62 |
 | Pixlies:Silver_Dust | Minecraft:iron_ore | 2/62 |
-| Pixlies:Gold_Dust | Minecraft:gold_ore | 20/40 |
-| Pixlies:Bronze_Dust | Minecraft:gold_ore | 10/40 |
-| Pixlies:Copper_Dust | Minecraft:gold_ore | 10/40 |
+| Pixlies:Gold_Dust | Minecraft:gold_ore | 20/45 |
+| Pixlies:Bronze_Dust | Minecraft:gold_ore | 10/45 |
+| Pixlies:Copper_Dust | Minecraft:gold_ore | 15/45 |
 | Pixlies:Carbon_Dust | Minecraft:coal_ore, Minecraft:coal | 1/1 |
 | Pixlies:Carbon | Minecraft:diamond_ore | 1/1 |
 | Pixlies:Biofuel | Minecraft:rotten_flesh, Minecraft:wheat, Minecraft:potato, Minecraft:carrot, Minecraft:pumpkin, Minecraft:pumpkin_pie, Minecraft:bread, Minecraft:melon, Minecraft:melon_slice | 1/1          |
