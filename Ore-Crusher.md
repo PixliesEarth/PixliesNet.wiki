@@ -28,7 +28,7 @@ At first you may think that it is complex, however its simple! The slot (with Mi
 | Pixlies:Copper_Dust | Minecraft:gold_ore | 15/45 |
 | Pixlies:Carbon_Dust | Minecraft:coal_ore, Minecraft:coal | 1/1 |
 | Pixlies:Carbon | Minecraft:diamond_ore | 1/1 |
-| Pixlies:Biofuel | Minecraft:rotten_flesh, Minecraft:wheat, Minecraft:potato, Minecraft:carrot, Minecraft:pumpkin, Minecraft:pumpkin_pie, Minecraft:bread, Minecraft:melon, Minecraft:melon_slice | 1/1          |
+| Pixlies:Biofuel | Minecraft:rotten_flesh, Minecraft:wheat, Minecraft:potato, Minecraft:carrot, Minecraft:pumpkin, Minecraft:pumpkin_pie, Minecraft:bread, Minecraft:melon, Minecraft:melon_slice, Minecraft:cactus, Minecraft:oak_sapling, Minecraft:dark_oak_sapling, Minecraft:jungle_sapling, Minecraft:acacia_sapling, Minecraft:spruce_sapling, Minecraft:birch_sapling | 1/1          |
 ## Extra
 The ore crusher is crafted in the [custom crafting table](https://github.com/PixliesEarth/PixliesNet/wiki/Custom-Crafting-Table)!
 ![image](https://user-images.githubusercontent.com/29169021/102344382-1aae2300-3f9c-11eb-92b3-968e4308e198.png)
