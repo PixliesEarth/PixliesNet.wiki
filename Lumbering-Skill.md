@@ -1,5 +1,5 @@
 # Lumbering
-Taming is a [purposeful skill](https://github.com/PixliesEarth/PixliesNet/wiki/Skills#purposeful-skills) that levels up as you break wood.
+Lumbering is a [purposeful skill](https://github.com/PixliesEarth/PixliesNet/wiki/Skills#purposeful-skills) that levels up as you break wood.
 ## Levelling up
 To level up lumbering you break wood! You get anywhere from 1 to 3 xp per log.
 ## Level rewards
