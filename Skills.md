@@ -7,7 +7,7 @@ There are currently 9 skills that can be levelled up.
 ## Cosmetic skills
 * [Building](https://github.com/PixliesEarth/PixliesNet/wiki/Building-Skill)
 * [Questing](https://github.com/PixliesEarth/PixliesNet/wiki/Questing-Skill)
-* [Gunting](https://github.com/PixliesEarth/PixliesNet/wiki/Hunting-Skill)
+* [Hunting](https://github.com/PixliesEarth/PixliesNet/wiki/Hunting-Skill)
 * [Fishing](https://github.com/PixliesEarth/PixliesNet/wiki/Fishing-Skill)
 * [Enchanting](https://github.com/PixliesEarth/PixliesNet/wiki/Enchanting-Skill)
 * [Taming](https://github.com/PixliesEarth/PixliesNet/wiki/Taming-Skill)
