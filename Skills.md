@@ -17,5 +17,5 @@ There are currently 9 skills that can be levelled up.
 * [Traveling](https://github.com/PixliesEarth/PixliesNet/wiki/Building-Skill)
 * [Farming](https://github.com/PixliesEarth/PixliesNet/wiki/Farming-Skill)
 ## Extra
-<b><i><u>Just because a skill is cosmetic currently doesn't mean it will gain a purpose later on!</u></i></b>
+<b><i><u>Just because a skill is cosmetic currently doesn't mean it will gain a purpose later on!</u></i></b><br>
 Skills were added in the [0.2 update](https://github.com/PixliesEarth/PixliesNet/wiki/Updates#02---skills)
