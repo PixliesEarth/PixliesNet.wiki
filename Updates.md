@@ -4,7 +4,6 @@
 ## 0.1 - beta release
 * Emoji support
 * New dynmap look
-* 
 ## 0.1.1 - Bug fixes and optimisations
 * Fixed scoreboard issues
 * Fixed a lot of recipes
