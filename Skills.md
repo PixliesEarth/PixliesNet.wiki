@@ -13,8 +13,8 @@ There are currently 9 skills that can be levelled up.
 * [Taming](https://github.com/PixliesEarth/PixliesNet/wiki/Taming-Skill)
 ## Purposeful skills
 * [Lumbering](https://github.com/PixliesEarth/PixliesNet/wiki/Lumbering-Skill)
-* [Mining](https://github.com/PixliesEarth/PixliesNet/wiki/Building-Skill)
-* [Traveling](https://github.com/PixliesEarth/PixliesNet/wiki/Building-Skill)
+* [Mining](https://github.com/PixliesEarth/PixliesNet/wiki/Mining-Skill)
+* [Traveling](https://github.com/PixliesEarth/PixliesNet/wiki/Traveling-Skill)
 * [Farming](https://github.com/PixliesEarth/PixliesNet/wiki/Farming-Skill)
 ## Extra
 <b><i><u>Just because a skill is cosmetic currently doesn't mean it will gain a purpose later on!</u></i></b><br>
