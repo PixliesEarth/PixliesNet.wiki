@@ -8,17 +8,13 @@ To make a missile you will need the following
 The multiblock is placed like the following<br>
 **layer 1**<br>
 air | [fin](https://github.com/PixliesEarth/PixliesNet/wiki/Missile_Fin) | air<br>
-[fin](https://github.com/PixliesEarth/PixliesNet/wiki/Missile_Fin) | air | [fin](https://github.com/PixliesEarth/PixliesNet/wiki/Missile_Fin)<br>
+[fin](https://github.com/PixliesEarth/PixliesNet/wiki/Missile_Fin) | [block](https://github.com/PixliesEarth/PixliesNet/wiki/Missile_Block)| [fin](https://github.com/PixliesEarth/PixliesNet/wiki/Missile_Fin)<br>
 air | [fin](https://github.com/PixliesEarth/PixliesNet/wiki/Missile_Fin) | air<br>
 **layer 2**<br>
 air | air | air<br>
 air | [block](https://github.com/PixliesEarth/PixliesNet/wiki/Missile_Block) | air<br>
 air | air | air<br>
 **layer 3**<br>
-air | air | air<br>
-air | [block](https://github.com/PixliesEarth/PixliesNet/wiki/Missile_Block) | air<br>
-air | air | air<br>
-**layer 4**<br>
 air | air | air<br>
 air | [warhead](https://github.com/PixliesEarth/PixliesNet/wiki/Missile_Warhead) | air<br>
 air | air | air<br>
