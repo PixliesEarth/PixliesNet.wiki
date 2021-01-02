@@ -55,3 +55,12 @@
 ## 0.2 - Skills!
 * New skills to level up!
 * Changed how guns work out the damage to do, making them no longer ignore all armour
+## 0.2.1/0.2.2 - Fine tuning & wars
+* Guns now have shooting cooldowns
+* Batteries removed as ICBM fuel, this  makes ICBMs about 5 times harder to make them effective
+* If foreigners enter your country, all members of your nation get an action bar message
+* Death messages are cooler now
+* Guns have a cool sound now
+* Removed the gulag system from the war, if you die, you die
+* You don't get kicked from wars if you time out
+* /nick doesn't consider colour codes into the length
