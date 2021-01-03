@@ -64,3 +64,12 @@
 * Removed the gulag system from the war, if you die, you die
 * You don't get kicked from wars if you time out
 * /nick doesn't consider colour codes into the length
+## 0.2.3 - Oil, Skills & Smiling faces
+* eat in other peoples territories
+* do :emoji: in in-game chat
+* Mining Skill only for Mining blocks
+* Building Skill only for Building Blocks
+* Walking skill doesn't send action bar
+* Oil Pump recipe added
+* Fixed chat-filter system
+* Bad words in discord don't get sent in-game
