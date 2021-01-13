@@ -36,6 +36,5 @@ Fuel | Explosive(blocks) | distance(100 blocks) | launch time(seconds) | player 
 [Fuel rod](https://github.com/PixliesEarth/PixliesNet/wiki/Fuel_Rod) | 1 | 5 | -3 | 0
 [Energy Core](https://github.com/PixliesEarth/PixliesNet/wiki/Energy_Core_Unprotected) | 9 | 12 | 15 | 35
 [Protected Energy Core](https://github.com/PixliesEarth/PixliesNet/wiki/Energy_Core_Protected) | 4 | 20 | -15 | 5
-[Battery](https://github.com/PixliesEarth/PixliesNet/wiki/Battery) | 6 | 0 | 1 | 0
 ## Extra
 You may get a [ICBM Card](https://github.com/PixliesEarth/PixliesNet/wiki/ICBM_Card), these are event items! They contain custom values for a missile.
