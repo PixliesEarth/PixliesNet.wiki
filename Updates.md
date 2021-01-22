@@ -1,6 +1,5 @@
-# Updates
 ## 0.0 - alpha release
-
+* SERVER RELEASE
 ## 0.1 - beta release
 * Emoji support
 * New dynmap look
