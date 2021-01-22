@@ -77,3 +77,6 @@
 ![image](https://user-images.githubusercontent.com/29169021/105475607-d3ecd080-5c9f-11eb-963e-f0b6ffe871b4.png)
 ## 0.2.5 - Cargo
 * Advanced Hopper - It works like a normal hopper, but works with PixlieFun machines
+## 0.2.5.1 - Bugfixes
+* If your profile is corrupted and you can't leave/join nations and can't write in chat, you'll be removed from your nation if you type in chat
+* You can't /pm yourself anymore
