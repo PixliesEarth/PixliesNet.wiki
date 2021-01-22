@@ -32,7 +32,7 @@
 * Fixed the Machine:Hydro_Generator recipe
 * Buffed gun damage, they now bypass armour
 ## 0.1.7 - Bug fixes and optimisations
-* Fixed the command '/nation settlments'
+* Fixed the command '/nation settlements'
 * Fixed the command '/nation menu'
 ## 0.1.8 - Christmas update!
 * Added Christmas themed items!
