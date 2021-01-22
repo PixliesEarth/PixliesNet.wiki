@@ -73,3 +73,8 @@
 * Oil Pump recipe added
 * Fixed chat-filter system
 * Bad words in discord don't get sent in-game
+## 0.2.4 - Skills menu
+* New skills menu (/skills)
+![image](https://user-images.githubusercontent.com/29169021/105475607-d3ecd080-5c9f-11eb-963e-f0b6ffe871b4.png)
+## 0.2.5 - Cargo
+* Advanced Hopper - It works like a normal hopper, but works with PixlieFun machines
